@@ -1,0 +1,436 @@
+{
+    "logros":  [
+                   {
+                       "anio":  2026,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Network Professional Data Center (CCNP Data Center)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2026/cisco-certified-network-professional-data-center-certificate.webp",
+                       "url":  "https://www.credly.com/badges/61a0e5bd-f312-4c72-ae9f-d1bab448b21d"
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center Core",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2026/cisco-certified-specialist-data-center-core-certificate.webp",
+                       "url":  "https://www.credly.com/badges/ebfee051-0d72-4f28-85dd-2b24e15bed72"
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center ACI Implementation",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2026/cisco-certified-specialist-data-center-aci-implementation-certificate.webp",
+                       "url":  "https://www.credly.com/badges/c556b68e-d611-4dbb-95bf-c65693a08bbc"
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Diciembre",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Cisco Cloud Control Sales Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2026/black-belt-cisco-cloud-control-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Diciembre",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Mastering Cisco IQ Capabilities and Demonstrations Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2026/cisco-iq-stage-2.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Diciembre",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Mastering Cisco IQ Capabilities and Demonstrations Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2026/cisco-iq-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Octubre",
+                       "tipo":  "Curso",
+                       "titulo":  "Cisco Silicon One for AI Networking (DCSOAI)",
+                       "emisor":  "Cisco U.",
+                       "imagen":  "logros/2026/cisco-silicon-one-ai-networking-dcsoai.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Octubre",
+                       "tipo":  "Badge",
+                       "titulo":  "AI Solutions on Cisco Infrastructure Essentials (DCAIE)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2026/badge-ai-solutions-cisco-infrastructure-essentials.webp",
+                       "url":  "https://www.credly.com/badges/80014771-ddd3-4a44-b7a8-58a2ea44e221"
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Octubre",
+                       "tipo":  "Curso",
+                       "titulo":  "AI Solutions on Cisco Infrastructure Essentials (DCAIE) — Diploma",
+                       "emisor":  "Cisco U.",
+                       "imagen":  "logros/2026/ai-solutions-cisco-infrastructure-dcaie.webp",
+                       "url":  "https://www.credly.com/badges/80014771-ddd3-4a44-b7a8-58a2ea44e221"
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Mayo",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Intersight Support Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2026/black-belt-intersight-support-stage-2.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2026,
+                       "mes":  "Mayo",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Nexus Switching Deployment Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2026/black-belt-nexus-switching-deployment-stage-2.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Network Professional Data Center (CCNP Data Center)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2025/cisco-certified-network-professional-data-center-certificate.webp",
+                       "url":  "https://www.credly.com/badges/61a0e5bd-f312-4c72-ae9f-d1bab448b21d"
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center Core",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2025/cisco-certified-specialist-data-center-core-certificate.webp",
+                       "url":  "https://www.credly.com/badges/ebfee051-0d72-4f28-85dd-2b24e15bed72"
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center ACI Implementation",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2025/cisco-certified-specialist-data-center-aci-implementation-certificate.webp",
+                       "url":  "https://www.credly.com/badges/c556b68e-d611-4dbb-95bf-c65693a08bbc"
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center ACI Advanced Implementation",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2025/cisco-certified-specialist-data-center-aci-advanced-implementation-certificate.webp",
+                       "url":  "https://www.credly.com/badges/aae4ec89-bfd2-4ca1-a84b-40f44384042d"
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "Julio",
+                       "tipo":  "Badge",
+                       "titulo":  "Managing Cisco Network Operating Systems (CNIOS)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2025/badge-managing-cisco-network-operating-systems.webp",
+                       "url":  "https://www.credly.com/badges/b82109ca-fa7e-4bba-9af5-dfe3112dddd7"
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "Julio",
+                       "tipo":  "Badge",
+                       "titulo":  "Automate AI Solutions on Cisco Infrastructure (DCAIAA)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2025/badge-automate-ai-solutions-cisco-infrastructure.webp",
+                       "url":  "https://www.credly.com/badges/de72b58a-fb2f-4859-bd34-f2def3bc963b"
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "Julio",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Nexus Hyperfabric Deployment Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2025/black-belt-nexus-hyperfabric-deployment-stage-2-jul-2025.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Nexus Hyperfabric Deployment Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2025/black-belt-nexus-hyperfabric-deployment-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt ACI Deployment Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2025/black-belt-aci-deployment-stage-2.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Nexus Switching Deployment Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2025/black-belt-nexus-switching-deployment-stage-1-eol-23-nov-2025.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "Abril",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt UCS Deployment Stage 1 (Abril 2025)",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2025/black-belt-ucs-deployment-stage-1-apr-2025.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "Julio",
+                       "tipo":  "Curso",
+                       "titulo":  "Automate AI Solutions on Cisco Infrastructure (DCAIAA)",
+                       "emisor":  "Cisco U.",
+                       "imagen":  "logros/2025/cisco-dcaiaa.webp",
+                       "url":  "https://www.credly.com/badges/de72b58a-fb2f-4859-bd34-f2def3bc963b"
+                   },
+                   {
+                       "anio":  2025,
+                       "mes":  "Julio",
+                       "tipo":  "Curso",
+                       "titulo":  "Managing Cisco Network Operating Systems (CNIOS)",
+                       "emisor":  "Cisco U.",
+                       "imagen":  "logros/2025/cnios-curso.webp",
+                       "url":  "https://www.credly.com/badges/b82109ca-fa7e-4bba-9af5-dfe3112dddd7"
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "Noviembre",
+                       "tipo":  "Badge",
+                       "titulo":  "Cisco Certified Specialist — Data Center ACI Advanced Implementation",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2024/badge-cisco-certified-specialist-dc-aci-advanced.webp",
+                       "url":  "https://www.credly.com/badges/aae4ec89-bfd2-4ca1-a84b-40f44384042d"
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Network Professional Data Center (CCNP Data Center)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2024/cisco-certified-network-professional-data-center-certificate.webp",
+                       "url":  "https://www.credly.com/badges/61a0e5bd-f312-4c72-ae9f-d1bab448b21d"
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center Core",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2024/cisco-certified-specialist-data-center-core-certificate.webp",
+                       "url":  "https://www.credly.com/badges/ebfee051-0d72-4f28-85dd-2b24e15bed72"
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center ACI Implementation",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2024/cisco-certified-specialist-data-center-aci-implementation-certificate.webp",
+                       "url":  "https://www.credly.com/badges/c556b68e-d611-4dbb-95bf-c65693a08bbc"
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "Noviembre",
+                       "tipo":  "Certificacion",
+                       "titulo":  "Cisco Certified Specialist — Data Center ACI Advanced Implementation",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2024/cisco-certified-specialist-data-center-aci-advanced-implementation-certificate.webp",
+                       "url":  "https://www.credly.com/badges/aae4ec89-bfd2-4ca1-a84b-40f44384042d"
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Intersight Support Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2024/black-belt-intersight-support-stage-2.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Support ACI Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2024/black-belt-support-aci-stage-2.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt ACI Deployment Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2024/black-belt-aci-deployment-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2024,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Implementing Cisco Application Centric Infrastructure — Advanced (DCACIA)",
+                       "emisor":  "Cisco U.",
+                       "imagen":  "logros/2024/cisco-u-implementing-cisco-application-centric-infrastructure-advanced-dcacia.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Support Nexus Stage 2",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/black-belt-support-nexus-stage-2.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt ACI Deployment Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/black-belt-aci-deployment-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Nexus Dashboard Deployment Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/black-belt-nexus-dashboard-deployment-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Nexus Switching Deployment Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/black-belt-nexus-switching-deployment-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Intersight Deployment Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/blackbelt-intersight-deployment-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Troubleshooting ACI Support Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/black-belt-troubleshooting-aci-support-stage-1-fy21.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Troubleshooting Nexus Support Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/black-belt-troubleshooting-nexus-support-stage-1-fy21.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2023,
+                       "mes":  "",
+                       "tipo":  "Curso",
+                       "titulo":  "Black Belt Support Stage 1",
+                       "emisor":  "Cisco Black Belt Academy",
+                       "imagen":  "logros/2023/black-belt-support-stage-1.webp",
+                       "url":  ""
+                   },
+                   {
+                       "anio":  2022,
+                       "mes":  "Diciembre",
+                       "tipo":  "Badge",
+                       "titulo":  "Cisco Certified Network Professional Data Center (CCNP Data Center)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2022/badge-ccnp-data-center.webp",
+                       "url":  "https://www.credly.com/badges/61a0e5bd-f312-4c72-ae9f-d1bab448b21d"
+                   },
+                   {
+                       "anio":  2022,
+                       "mes":  "Diciembre",
+                       "tipo":  "Badge",
+                       "titulo":  "Cisco Certified Specialist — Data Center ACI",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2022/badge-cisco-certified-specialist-dc-aci.webp",
+                       "url":  "https://www.credly.com/badges/c556b68e-d611-4dbb-95bf-c65693a08bbc"
+                   },
+                   {
+                       "anio":  2022,
+                       "mes":  "Noviembre",
+                       "tipo":  "Badge",
+                       "titulo":  "Cisco Certified Specialist — Data Center Core",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/2022/badge-cisco-certified-specialist-dc-core.webp",
+                       "url":  "https://www.credly.com/badges/ebfee051-0d72-4f28-85dd-2b24e15bed72"
+                   },
+                   {
+                       "anio":  "Anteriores",
+                       "mes":  "",
+                       "tipo":  "Badge",
+                       "titulo":  "CCNA",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/anteriores/badge-ccna.webp",
+                       "url":  "https://www.credly.com/badges/06d5771c-5215-48c3-ad7f-42d266ddac6a"
+                   },
+                   {
+                       "anio":  "Anteriores",
+                       "mes":  "",
+                       "tipo":  "Badge",
+                       "titulo":  "Cisco Certified Network Associate Routing and Switching (CCNA R\u0026S)",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/anteriores/badge-ccna-routing-and-switching.webp",
+                       "url":  "https://www.credly.com/badges/52380196-f98c-46ce-8be7-2b0714ec1382"
+                   },
+                   {
+                       "anio":  "Anteriores",
+                       "mes":  "",
+                       "tipo":  "Badge",
+                       "titulo":  "Linux Unhatched",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/anteriores/badge-linux-unhatched.webp",
+                       "url":  "https://www.credly.com/badges/ee76f89a-f29b-425d-938f-460a39a80d3f"
+                   },
+                   {
+                       "anio":  "Anteriores",
+                       "mes":  "",
+                       "tipo":  "Badge",
+                       "titulo":  "Understanding of Cisco Network Devices",
+                       "emisor":  "Cisco",
+                       "imagen":  "logros/anteriores/badge-understanding-cisco-network-devices.webp",
+                       "url":  "https://www.credly.com/badges/14de327f-09c6-48b5-8611-a5b35816202a"
+                   }
+               ]
+}
